@@ -1,0 +1,64 @@
+From: security-alert@paypa1-support.com
+To: john.doe@company.com
+Subject: URGENT: Your PayPal Account Has Been Suspended - Immediate Action Required
+Date: Mon, 16 Jun 2026 03:42:17 +0000
+Message-ID: <48291.1234567890@paypa1-support.com>
+MIME-Version: 1.0
+Content-Type: text/html
+X-Mailer: Microsoft Outlook 14.0
+X-Originating-IP: 185.220.101.45
+Received: from mail.paypa1-support.com (185.220.101.45)
+        by smtp.company.com with SMTP id x7sm123456;
+        Mon, 16 Jun 2026 03:42:17 +0000
+Return-Path: <bounce@spamnode-ru.net>
+X-Spam-Status: Yes, score=8.4
+X-Spam-Flag: YES
+Authentication-Results: smtp.company.com;
+        dkim=fail (signature verification failed);
+        spf=fail (domain does not designate 185.220.101.45 as permitted sender);
+        dmarc=fail
+
+<!DOCTYPE html>
+<html>
+<body>
+
+Dear Valued Customer,
+
+We have detected unusual activity on your PayPal account and have 
+temporarily suspended access to protect your funds.
+
+To restore your account access, you must verify your information 
+within 24 HOURS or your account will be PERMANENTLY CLOSED.
+
+Click here to verify your account immediately:
+http://paypa1-account-verify.ru/secure/login?token=a8f3k2p9x&redirect=paypal.com
+
+Your account details required for verification:
+- Full Name
+- Date of Birth  
+- Credit Card Number
+- CVV Code
+- Online Banking Password
+
+If you do not verify within 24 hours, your account balance of $2,847.50 
+will be frozen and you will lose access permanently.
+
+Thank you for being a PayPal customer.
+
+Regards,
+PayPal Security Team
+PayPal Inc., 2211 North First Street, San Jose, CA 95131
+
+© 2026 PayPal, Inc. All rights reserved.
+</body>
+</html>
+
+--ADDITIONAL HEADERS FOR ANALYSIS--
+Sender Real Domain: paypa1-support.com (NOT paypal.com)
+Sender IP: 185.220.101.45 (Known Tor Exit Node / Malicious IP)
+SPF Check: FAIL
+DKIM Check: FAIL  
+DMARC Check: FAIL
+Return Path: bounce@spamnode-ru.net (Russian spam node)
+Link Domain: paypa1-account-verify.ru (Russian TLD - .ru)
+Spam Score: 8.4/10
